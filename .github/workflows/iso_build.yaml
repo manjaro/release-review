@@ -38,7 +38,7 @@ jobs:
           edition: ${{ matrix.edition }}
           branch: ${{ matrix.branch }}
           scope: ${{ matrix.scope }}
-          version: "27.0"
+          version: "27.1"
           kernel: ${{ matrix.kernel }}
           code-name: "Caldonia"
           release-tag: ${{ needs.prepare-release.outputs.release_tag }}
