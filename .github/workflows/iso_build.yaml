@@ -24,7 +24,7 @@ jobs:
       matrix:
         ##### EDIT ME #####
         KERNEL: [linux73, linux618]
-        EDITION: [gnome-next, xfce, kde-next]
+        EDITION: [gnome, xfce, kde]
         BRANCH: [testing]
         SCOPE: [minimal,full]
         ###################
